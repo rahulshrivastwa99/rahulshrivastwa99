@@ -1,96 +1,88 @@
-# Hi, I'm Rahul Shrivastwa 👋
+# Rahul Shrivastwa
 
-### Software & AI Developer | Building AI-Powered Products & Scalable Web Applications
+### Software Engineer | Engineering Lead — AI, Backend & Cloud Systems
 
-Building practical software products with a strong focus on backend systems, automation workflows, and real-world problem solving.
+Building scalable products, intelligent systems and production-ready software.
 
-<p align="left">
-  <em>🚀 Building the future of intelligent hiring at <strong><a href="https://quickruit.in">QuickRuit AI</a></strong></em>
+I work at the intersection of backend engineering, AI integration, system architecture and cloud infrastructure.
+
+---
+
+### Currently Building
+
+- [QuickRuit](https://quickruit.in) — AI-powered hiring, interviews and candidate evaluation.
+- [QuickCampus](https://quickruit.in/apps) — Digital campus and student readiness ecosystem.
+
+---
+
+### Engineering Focus
+
+| Domain | Technologies & Concepts |
+|---|---|
+| **Languages** | Java, JavaScript, Python, PHP, SQL |
+| **Backend** | Node.js, Express.js, FastAPI, REST APIs |
+| **Frontend** | React.js, Next.js, TypeScript, Tailwind CSS |
+| **Databases** | MongoDB, PostgreSQL, Firebase |
+| **AI Engineering** | LLM Integration, Gemini API, AI Workflows, Resume Parsing, Intelligent Evaluation |
+| **System Design** | Microservices, Distributed Systems, Async Processing, Message Queues, RBAC, Real-Time Systems |
+| **DevOps & Cloud** | Docker, CI/CD, GCP, Linux, Bash, Render, Vercel |
+| **Infrastructure** | Redis, BullMQ, WebSockets, WebRTC, Cloudinary |
+| **Engineering Practices** | API Design, Code Reviews, Technical Leadership, Performance Optimization |
+
+---
+
+### Selected Engineering Work
+
+**01. QuickRuit AI** — [Live Platform](https://quickruit.in)
+
+AI-powered recruitment and candidate evaluation platform.
+
+- Microservices architecture with Node.js and FastAPI.
+- Asynchronous task processing with Redis and BullMQ.
+- Real-time interview monitoring using WebRTC and WebSockets.
+- AI-driven candidate analysis and automated evaluation.
+- Designed to handle 200+ concurrent interview sessions.
+
+**02. GitTogether** — AI-Powered Collaboration
+
+- Gemini-powered resume parsing and skill extraction.
+- Real-time collaboration using Socket.io.
+- Low-latency synchronization and concurrent state management.
+- Automated team discovery and onboarding workflows.
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rahulshrivastwa99&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rahulshrivastwa99&hide_border=true&theme=transparent" width="49%" />
 </p>
-I am the driving force behind QuickRuit AI, a startup utilizing AI to revolutionize and streamline the recruitment process.
 
----
-
-## 🚀 About Me
-
-- 🌍 **Location:** India
-- ✉️ **Contact:** [rahulshrivastwa1@gmail.com](mailto:rahulshrivastwa1@gmail.com)
-- Working across MERN stack, FastAPI, PostgreSQL, and backend systems
-- Exploring DevOps concepts including Docker, CI/CD workflows, and deployment practices
-- Strengthening fundamentals in Java, DSA, DBMS, OOPs, and Operating Systems
-- Interested in backend engineering, APIs, automation workflows, and production systems
-- 🤝 **Collaboration:** Always open to collaborating on Full-Stack, AI, and Open-Source projects!
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Backend & Database
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-
----
-
-## 🌟 Featured Project — QuickRuit AI
-
-<a href="https://quickruit.in">
-  <img src="https://img.shields.io/badge/Visit-QuickRuit_AI-0891b2?style=for-the-badge" alt="QuickRuit AI"/>
-</a>
-
-QuickRuit AI is an AI-powered first-round hiring automation platform focused on reducing manual candidate screening through intelligent workflows, automated assessments, and scalable backend systems.
-
-### Key Highlights
-- AI-powered candidate screening workflows
-- Real-time interview monitoring system
-- Async background processing using Redis & BullMQ
-- Scalable backend architecture using FastAPI & Node.js
-- Workflow automation for smarter hiring
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <a href="http://www.github.com/rahulshrivastwa99">
-    <img src="https://github-readme-stats.vercel.app/api?username=rahulshrivastwa99&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="rahulshrivastwa99's GitHub stats" />
-  </a>
-  <a href="http://www.github.com/rahulshrivastwa99">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=rahulshrivastwa99&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" />
-  </a>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulshrivastwa99&layout=compact&hide_border=true&theme=transparent" />
 </p>
 
 ---
 
-## 🤝 Connect With Me
+### Let's Connect
 
 <p align="left">
-<a href="https://github.com/rahulshrivastwa99">
-<img src="https://skillicons.dev/icons?i=github" height="40"/>
-</a>
-<a href="https://linkedin.com/in/rahul-shrivastwa">
-<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-</a>
-<a href="mailto:rahulshrivastwa1@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="40"/>
-</a>
+  <a href="mailto:rahul@quickruit.in">
+    <img src="https://img.shields.io/badge/Email-Contact-333333?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/rahulshrivastwa99">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+**Email:** rahul@quickruit.in
+
+---
+
+<p align="center">
+  <sub>Engineering products. Solving real problems. Shipping consistently.</sub>
 </p>
